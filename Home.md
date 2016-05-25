@@ -1,0 +1,27 @@
+## Steps for preparing as docker images
+
+
+### i. create docker container using ubuntu image
+
+***
+
+* create a docker container name **paymentLink** with pseudo-TTY(-t) and STDIN opne(i) using **ubuntu** image and run bash shell (/bin/bash) command. This will enter the TTY
+   
+    `docker run --name paymentLink -ti ubuntu /bin/bash`
+
+### ii. Prepare the container environment
+
+***
+
+* update the ubuntu package
+
+   `apt-get update`
+
+* Install git (as we need to check out from this repo)
+
+    `apt-get install git`
+
+* Install JRE 8 (can use `apt-cache search` to find by keyword)
+
+    `apt-get install openjdk-8-jre-headless`
+
