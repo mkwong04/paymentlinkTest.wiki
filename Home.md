@@ -25,10 +25,27 @@
 
     `apt-get install openjdk-8-jre-headless`
 
-### iii. clone from git repo
+### iii. setting up play application for "paymentLink"
 
 ***
 
+* create directory under e.g. /home/usr/paymentlink
+
 * pull and clone a copy from this repo
 
-    `git clone git://github.com/mkwong04/paymentlinkTest`
+    `git clone https://github.com/mkwong04/paymentlinkTest.git`
+
+* change the mode for **start** file 
+    
+    `chmod 755 start`
+
+* verify that the application can start properly
+
+     `./start`
+
+### iv. modify bash startup script handling for clean up paymentlink play app's RUNNING_PID, 
+
+* install VI editor
+
+    `apt-get install vim`
+
