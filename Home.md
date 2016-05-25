@@ -43,9 +43,17 @@
 
      `./start`
 
-### iv. modify bash startup script handling for clean up paymentlink play app's RUNNING_PID, 
+### iv. modify bash startup script handling for clean up paymentlink play app's RUNNING_PID
+
+***
 
 * install VI editor
 
     `apt-get install vim`
+
+* edit the bash startup script
+
+    `vi /etc/bash.bashrc`
+
+* added the following line and save
 
