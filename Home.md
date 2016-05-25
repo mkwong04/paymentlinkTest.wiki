@@ -82,3 +82,7 @@
         fi
 
     `fi`
+
+* remove the VI editor package
+
+    `apt-get remove vim`
