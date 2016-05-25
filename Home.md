@@ -57,3 +57,28 @@
 
 * added the following line and save
 
+   `#play app is not runnung and RUNNING.PID exist, delete it`
+
+    `echo 'ps -ae | grep java | wc -l'`
+
+    `# check if play app is not running`
+
+    `if [ 'ps -ae | grep java | wc -l' -eq 0 ]; then`
+
+        echo "play not running"
+
+        #if RUNNING_PID exist need to remove the RUNNING_PID so that subsequent call to start script able to start
+
+        if [ -e "/home/usr/paymentlink/paymentlinkTest/RUNNING_PID" ]; then
+
+            echo "RUNNING_PID exists"
+
+            rm //home/usr/paymentlink/paymentlinkTest/RUNNING_PID
+
+        else
+
+            echo "RUNNING_PID not exist"
+
+        fi
+
+    `fi`
