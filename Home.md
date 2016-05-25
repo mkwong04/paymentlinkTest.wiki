@@ -86,3 +86,13 @@
 * remove the VI editor package
 
     `apt-get remove vim`
+
+### v. commit the container as image to docker remote images
+
+* find out the container id of the paymentlink container instance
+
+    `docker ps -a`
+
+* commit the container to remote docker repository (must have register an account)
+
+    `docker commit eab23ed68b82 ribbituptest/paymentlink`
