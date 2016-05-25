@@ -25,3 +25,10 @@
 
     `apt-get install openjdk-8-jre-headless`
 
+### iii. clone from git repo
+
+***
+
+* pull and clone a copy from this repo
+
+    `git clone git://github.com/mkwong04/paymentlinkTest`
