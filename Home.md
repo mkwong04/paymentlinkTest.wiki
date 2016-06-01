@@ -93,6 +93,10 @@
 
     `docker ps -a`
 
-* commit the container to remote docker repository (must have register an account)
+* compact the container and commit to local docker repository 
 
-    `docker commit eab23ed68b82 ribbituptest/paymentlink`
+    `docker export eab23ed68b82 | docker import - ribbituptest/paymentlink:latest`
+
+* publish to docker hub remote container (may required to login if login credential info not initialized)
+
+    `docker push ribbituptest/paymentlink`
